@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/ritwik-1810/ritwikkibua/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1871-jump-game-vii](https://github.com/ritwik-1810/ritwikkibua/tree/master/1871-jump-game-vii) |
 | [2054-two-best-non-overlapping-events](https://github.com/ritwik-1810/ritwikkibua/tree/master/2054-two-best-non-overlapping-events) |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/ritwik-1810/ritwikkibua/tree/master/2327-number-of-people-aware-of-a-secret) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/ritwik-1810/ritwikkibua/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2466-count-ways-to-build-good-strings](https://github.com/ritwik-1810/ritwikkibua/tree/master/2466-count-ways-to-build-good-strings) |
 | [2501-longest-square-streak-in-an-array](https://github.com/ritwik-1810/ritwikkibua/tree/master/2501-longest-square-streak-in-an-array) |
@@ -695,6 +696,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/ritwik-1810/ritwikkibua/tree/master/1260-shift-2d-grid) |
 | [2211-count-collisions-on-a-road](https://github.com/ritwik-1810/ritwikkibua/tree/master/2211-count-collisions-on-a-road) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/ritwik-1810/ritwikkibua/tree/master/2274-keep-multiplying-found-values-by-two) |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/ritwik-1810/ritwikkibua/tree/master/2327-number-of-people-aware-of-a-secret) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/ritwik-1810/ritwikkibua/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2483-task-scheduler-ii](https://github.com/ritwik-1810/ritwikkibua/tree/master/2483-task-scheduler-ii) |
 | [3433-count-mentions-per-user](https://github.com/ritwik-1810/ritwikkibua/tree/master/3433-count-mentions-per-user) |
@@ -917,4 +919,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2360-longest-cycle-in-a-graph](https://github.com/ritwik-1810/ritwikkibua/tree/master/2360-longest-cycle-in-a-graph) |
+## Queue
+|  |
+| ------- |
+| [2327-number-of-people-aware-of-a-secret](https://github.com/ritwik-1810/ritwikkibua/tree/master/2327-number-of-people-aware-of-a-secret) |
 <!---LeetCode Topics End-->
