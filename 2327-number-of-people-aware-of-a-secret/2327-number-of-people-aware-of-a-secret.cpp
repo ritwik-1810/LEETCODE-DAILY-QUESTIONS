@@ -10,7 +10,7 @@ public:
         
         int result = 0;
 
-        for(int i=day-forget+1;i<=day-delay;i++)
+        for(int i=day-forget+1;i<=day-delay;i++)  // day i pe kitne logo ko pata hai
         {
            if(i>0)
            result = (result + solve(i,delay,forget))%MOD;
@@ -24,7 +24,7 @@ public:
 
         memset(dp,-1,sizeof(dp));
 
-        for(int i=n-forget+1;i<=n;i++)
+        for(int i=n-forget+1;i<=n;i++)  // day end tak kitne logo ko pata hai
         {
             if(i>0)
             ans = (ans + solve(i,delay,forget))%MOD;
