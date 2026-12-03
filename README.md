@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/ritwik-1810/ritwikkibua/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3415-check-if-grid-satisfies-conditions](https://github.com/ritwik-1810/ritwikkibua/tree/master/3415-check-if-grid-satisfies-conditions) |
 | [3424-minimum-cost-to-make-arrays-identical](https://github.com/ritwik-1810/ritwikkibua/tree/master/3424-minimum-cost-to-make-arrays-identical) |
+| [3425-longest-special-path](https://github.com/ritwik-1810/ritwikkibua/tree/master/3425-longest-special-path) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/ritwik-1810/ritwikkibua/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3433-count-mentions-per-user](https://github.com/ritwik-1810/ritwikkibua/tree/master/3433-count-mentions-per-user) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/ritwik-1810/ritwikkibua/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2661-smallest-missing-non-negative-integer-after-operations](https://github.com/ritwik-1810/ritwikkibua/tree/master/2661-smallest-missing-non-negative-integer-after-operations) |
 | [3026-maximum-good-subarray-sum](https://github.com/ritwik-1810/ritwikkibua/tree/master/3026-maximum-good-subarray-sum) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/ritwik-1810/ritwikkibua/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
+| [3425-longest-special-path](https://github.com/ritwik-1810/ritwikkibua/tree/master/3425-longest-special-path) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/ritwik-1810/ritwikkibua/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/ritwik-1810/ritwikkibua/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3531-count-covered-buildings](https://github.com/ritwik-1810/ritwikkibua/tree/master/3531-count-covered-buildings) |
@@ -550,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2872-maximum-number-of-k-divisible-components](https://github.com/ritwik-1810/ritwikkibua/tree/master/2872-maximum-number-of-k-divisible-components) |
 | [3203-find-minimum-diameter-after-merging-two-trees](https://github.com/ritwik-1810/ritwikkibua/tree/master/3203-find-minimum-diameter-after-merging-two-trees) |
 | [3310-remove-methods-from-project](https://github.com/ritwik-1810/ritwikkibua/tree/master/3310-remove-methods-from-project) |
+| [3425-longest-special-path](https://github.com/ritwik-1810/ritwikkibua/tree/master/3425-longest-special-path) |
 | [3863-power-grid-maintenance](https://github.com/ritwik-1810/ritwikkibua/tree/master/3863-power-grid-maintenance) |
 ## Union Find
 |  |
@@ -663,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2236-root-equals-sum-of-children](https://github.com/ritwik-1810/ritwikkibua/tree/master/2236-root-equals-sum-of-children) |
 | [2872-maximum-number-of-k-divisible-components](https://github.com/ritwik-1810/ritwikkibua/tree/master/2872-maximum-number-of-k-divisible-components) |
 | [3203-find-minimum-diameter-after-merging-two-trees](https://github.com/ritwik-1810/ritwikkibua/tree/master/3203-find-minimum-diameter-after-merging-two-trees) |
+| [3425-longest-special-path](https://github.com/ritwik-1810/ritwikkibua/tree/master/3425-longest-special-path) |
 ## Binary Tree
 |  |
 | ------- |
@@ -781,6 +785,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2772-apply-operations-to-make-all-array-elements-equal-to-zero](https://github.com/ritwik-1810/ritwikkibua/tree/master/2772-apply-operations-to-make-all-array-elements-equal-to-zero) |
 | [3026-maximum-good-subarray-sum](https://github.com/ritwik-1810/ritwikkibua/tree/master/3026-maximum-good-subarray-sum) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/ritwik-1810/ritwikkibua/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
+| [3425-longest-special-path](https://github.com/ritwik-1810/ritwikkibua/tree/master/3425-longest-special-path) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/ritwik-1810/ritwikkibua/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Binary Search Tree
 |  |
