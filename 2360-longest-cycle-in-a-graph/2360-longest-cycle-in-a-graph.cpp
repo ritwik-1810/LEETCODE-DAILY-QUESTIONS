@@ -1,57 +1,64 @@
 class Solution {
 public:
-    void DFS(vector<int>& edges,vector<bool>&inRecur,vector<bool>&vis,vector<int>&count,int &maxi,int i)
+    void dfs(int i,unordered_map<int,vector<int>>&adj,vector<int>&count,vector<bool>&vis,vector<bool>&inRecur,int &maxi)
     {
         vis[i]=true;
 
         inRecur[i]=true;
-
-        int v = edges[i];
         
-        if(v!=-1 && !vis[v])
+        for(auto v:adj[i])
         {
-            count[v]=count[i]+1;
-            DFS(edges,inRecur,vis,count,maxi,v);
-        }
-        else if(v!=-1 && inRecur[v])
-        {
-            maxi = max(maxi,count[i]-count[v]+1);
-        }
-        
+            if(!vis[v])
+            {
+               count[v]+=count[i];
 
-        inRecur[i] = false;
+               dfs(v,adj,count,vis,inRecur,maxi);
 
+               count[v]-=count[i];
+
+            }
+            else if(inRecur[v])
+            {
+                maxi = max(maxi, count[i] - count[v] + 1);
+            }
+        }
+
+        inRecur[i]=false;
     }
     int longestCycle(vector<int>& edges) {
 
-        int size = edges.size();
+        int n = edges.size();
 
-        vector<bool>inRecur(size);
+        vector<int>count(n,1);
 
-        vector<bool>vis(size);
+        vector<bool>vis(n);
 
-        vector<int>count(size,1);
+        vector<bool>inRecur(n);
 
-        int maxi=-1;
+        unordered_map<int,vector<int>>adj;
 
-        for(int i=0;i<size;i++)
+        for(int i=0;i<n;i++)
+        {
+            if(edges[i]!=-1)
+            {
+                adj[i].push_back(edges[i]);
+            }
+        }
+
+        int maxi=INT_MIN;
+
+        for(int i=0;i<n;i++)
         {
             if(!vis[i])
             {
-            
-             int max1=0;
-
-             count[i]=1;
-
-             DFS(edges,inRecur,vis,count,max1,i);
-
-             if(max1>0) maxi=max(maxi,max1);
-
+                dfs(i,adj,count,vis,inRecur,maxi);
             }
- 
         }
 
-        return maxi;
 
+        if(maxi==INT_MIN) return -1;
+
+        return maxi;
+        
     }
 };
