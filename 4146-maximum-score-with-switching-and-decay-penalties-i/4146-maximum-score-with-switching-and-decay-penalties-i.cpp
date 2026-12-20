@@ -1,6 +1,7 @@
 class Solution {
 public:
     long long dp[1001][3][1001];
+    bool vis[1001][3][1001];
 
     long long solve(int i,int prev,int k,vector<vector<int>>& events, vector<vector<int>>& transitionCost, vector<int>& decay)
     {
@@ -9,7 +10,7 @@ public:
             return 0;
         }
 
-        if(dp[i][prev][k]!=-1)
+        if(vis[i][prev][k])
         {
             return dp[i][prev][k];
         }
@@ -35,12 +36,13 @@ public:
 
             ans = max(ans,score);
         }
-
+        
+        vis[i][prev][k]=true;
         return dp[i][prev][k] = ans;
     }
     long long maxScore(vector<vector<int>>& events, vector<vector<int>>& transitionCost, vector<int>& decay) {
 
-        memset(dp,-1,sizeof(dp));
+        memset(vis,false,sizeof(vis));
 
         long long ans=LLONG_MIN;
 
