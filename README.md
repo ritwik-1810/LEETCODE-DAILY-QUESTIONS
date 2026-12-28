@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-power-grid-maintenance](https://github.com/ritwik-1810/ritwikkibua/tree/master/3863-power-grid-maintenance) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ritwik-1810/ritwikkibua/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ritwik-1810/ritwikkibua/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ritwik-1810/ritwikkibua/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/ritwik-1810/ritwikkibua/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Dynamic Programming
 |  |
@@ -830,6 +831,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/ritwik-1810/ritwikkibua/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3425-longest-special-path](https://github.com/ritwik-1810/ritwikkibua/tree/master/3425-longest-special-path) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/ritwik-1810/ritwikkibua/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ritwik-1810/ritwikkibua/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search Tree
 |  |
 | ------- |
