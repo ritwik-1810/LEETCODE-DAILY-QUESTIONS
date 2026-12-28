@@ -35,7 +35,7 @@ public:
             if(diffArr[j]==0)
             {
                miniCost+=1;
-               j+=3;
+               j=min(size,j+3);
             }
             else
             {
