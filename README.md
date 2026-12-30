@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/ritwik-1810/ritwikkibua/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/ritwik-1810/ritwikkibua/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/ritwik-1810/ritwikkibua/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritwik-1810/ritwikkibua/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3531-count-covered-buildings](https://github.com/ritwik-1810/ritwikkibua/tree/master/3531-count-covered-buildings) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/ritwik-1810/ritwikkibua/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/ritwik-1810/ritwikkibua/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2466-count-ways-to-build-good-strings](https://github.com/ritwik-1810/ritwikkibua/tree/master/2466-count-ways-to-build-good-strings) |
 | [2501-longest-square-streak-in-an-array](https://github.com/ritwik-1810/ritwikkibua/tree/master/2501-longest-square-streak-in-an-array) |
 | [2786-visit-array-positions-to-maximize-score](https://github.com/ritwik-1810/ritwikkibua/tree/master/2786-visit-array-positions-to-maximize-score) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritwik-1810/ritwikkibua/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/ritwik-1810/ritwikkibua/tree/master/3573-best-time-to-buy-and-sell-stock-v) |
 | [3620-network-recovery-pathways](https://github.com/ritwik-1810/ritwikkibua/tree/master/3620-network-recovery-pathways) |
 | [3693-climbing-stairs-ii](https://github.com/ritwik-1810/ritwikkibua/tree/master/3693-climbing-stairs-ii) |
@@ -623,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/ritwik-1810/ritwikkibua/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2351-first-letter-to-appear-twice](https://github.com/ritwik-1810/ritwikkibua/tree/master/2351-first-letter-to-appear-twice) |
 | [2791-count-paths-that-can-form-a-palindrome-in-a-tree](https://github.com/ritwik-1810/ritwikkibua/tree/master/2791-count-paths-that-can-form-a-palindrome-in-a-tree) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritwik-1810/ritwikkibua/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3676-smallest-number-with-all-set-bits](https://github.com/ritwik-1810/ritwikkibua/tree/master/3676-smallest-number-with-all-set-bits) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/ritwik-1810/ritwikkibua/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Two Pointers
@@ -869,6 +872,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3203-find-minimum-diameter-after-merging-two-trees](https://github.com/ritwik-1810/ritwikkibua/tree/master/3203-find-minimum-diameter-after-merging-two-trees) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ritwik-1810/ritwikkibua/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/ritwik-1810/ritwikkibua/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritwik-1810/ritwikkibua/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/ritwik-1810/ritwikkibua/tree/master/3620-network-recovery-pathways) |
 ## Doubly-Linked List
 |  |
@@ -889,6 +893,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2360-longest-cycle-in-a-graph](https://github.com/ritwik-1810/ritwikkibua/tree/master/2360-longest-cycle-in-a-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritwik-1810/ritwikkibua/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3620-network-recovery-pathways](https://github.com/ritwik-1810/ritwikkibua/tree/master/3620-network-recovery-pathways) |
 ## Shortest Path
 |  |
@@ -1005,4 +1010,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/ritwik-1810/ritwikkibua/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritwik-1810/ritwikkibua/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
