@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1652-defuse-the-bomb](https://github.com/ritwik-1810/ritwikkibua/tree/master/1652-defuse-the-bomb) |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/ritwik-1810/ritwikkibua/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1720-decode-xored-array](https://github.com/ritwik-1810/ritwikkibua/tree/master/1720-decode-xored-array) |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/ritwik-1810/ritwikkibua/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/ritwik-1810/ritwikkibua/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ritwik-1810/ritwikkibua/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1854-maximum-population-year](https://github.com/ritwik-1810/ritwikkibua/tree/master/1854-maximum-population-year) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1262-greatest-sum-divisible-by-three](https://github.com/ritwik-1810/ritwikkibua/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1633-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/ritwik-1810/ritwikkibua/tree/master/1633-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/ritwik-1810/ritwikkibua/tree/master/1700-minimum-time-to-make-rope-colorful) |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/ritwik-1810/ritwikkibua/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [1871-jump-game-vii](https://github.com/ritwik-1810/ritwikkibua/tree/master/1871-jump-game-vii) |
 | [2054-two-best-non-overlapping-events](https://github.com/ritwik-1810/ritwikkibua/tree/master/2054-two-best-non-overlapping-events) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ritwik-1810/ritwikkibua/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/ritwik-1810/ritwikkibua/tree/master/0095-unique-binary-search-trees-ii) |
 | [0756-pyramid-transition-matrix](https://github.com/ritwik-1810/ritwikkibua/tree/master/0756-pyramid-transition-matrix) |
 | [0787-sliding-puzzle](https://github.com/ritwik-1810/ritwikkibua/tree/master/0787-sliding-puzzle) |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/ritwik-1810/ritwikkibua/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -622,6 +625,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/ritwik-1810/ritwikkibua/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1542-find-longest-awesome-substring](https://github.com/ritwik-1810/ritwikkibua/tree/master/1542-find-longest-awesome-substring) |
 | [1720-decode-xored-array](https://github.com/ritwik-1810/ritwikkibua/tree/master/1720-decode-xored-array) |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/ritwik-1810/ritwikkibua/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/ritwik-1810/ritwikkibua/tree/master/1930-unique-length-3-palindromic-subsequences) |
 | [2351-first-letter-to-appear-twice](https://github.com/ritwik-1810/ritwikkibua/tree/master/2351-first-letter-to-appear-twice) |
 | [2791-count-paths-that-can-form-a-palindrome-in-a-tree](https://github.com/ritwik-1810/ritwikkibua/tree/master/2791-count-paths-that-can-form-a-palindrome-in-a-tree) |
@@ -1013,5 +1017,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bitmask
 |  |
 | ------- |
+| [1723-find-minimum-time-to-finish-all-jobs](https://github.com/ritwik-1810/ritwikkibua/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ritwik-1810/ritwikkibua/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
